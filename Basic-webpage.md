@@ -23,7 +23,7 @@ But first, let's create some structure. Create a `components` folder inside our 
 ```js
 import App from "./components/App";
 ``` 
-In the `components` folder create `Navigation.js`. Most of the code is taken from [React Bootstrap examples for a mobile-friendly NavBar](https://react-bootstrap.github.io/components/navbar/#navbars-mobile-friendly)
+In the `components` folder create `Navigation.js`. Most of the code is taken from [React Bootstrap example for a mobile-friendly NavBar](https://react-bootstrap.github.io/components/navbar/#navbars-mobile-friendly)
 ```js
 import React from "react";
 import Navbar from "react-bootstrap/Navbar";
