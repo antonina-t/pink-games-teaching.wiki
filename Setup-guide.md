@@ -136,11 +136,12 @@ This enables us to run `npm run build`, `npm run start` or `npm run predeploy` i
 Let’s start with 
 ```sh
 npm run build
-``` and check that `Webpack` creates a dist folder with two files: `index.html` and `main.js`.
+```
+and check that `Webpack` creates a dist folder with two files: `index.html` and `main.js`.
 
-Now lets run 
+Now let's run 
 ```sh
-80npm start
+npm start
 ```
 which is a shorthand for `npm run start`. Your browser should open with a page saying “Hello, world!” at `localhost:8080`. This is our `App` component that has been rendered.
 Try changing “Hello, world” in `App.js` to something else and see how it’s automatically switched in the browser when you save the file. To stop the dev server, press `Ctrl + C` in the terminal.
@@ -184,13 +185,13 @@ git add --all
 git commit -m “Initial commit”
 ```
 
-Now that we have a local commit (that only exists on our computer), we want to push it to our GitHub repository. Go to [https://github.com] and create a new repository. Then run the lines for “…or push an existing repository from the command line” in your terminal. I got these (make sure to run you own):
+Now that we have a local commit (that only exists on our computer), we want to push it to our GitHub repository. Go to [https://github.com](https://github.com) and create a new repository. Then run the lines for “…or push an existing repository from the command line” in your terminal. I got these (make sure to run you own):
 ```sh
 git remote add origin https://github.com/antonina-t/pink-games-teaching.git
 git push -u origin master
 ```
 
-## Publish to GiyHub Pages
+## Publish to GitHub Pages
 
 As the last step, let’s publish our application to GitHub Pages, so that our friends can play with it. For that, we need to create a new branch that will contain what’s in the `dist` directory. This can be easily done using the `git subtree split` command. Let’s create a new script in `package.json`, called `deploy`:
 ```js
