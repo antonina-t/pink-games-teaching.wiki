@@ -21,10 +21,10 @@ Now we can use React Bootstrap components! Let's create a responsive navigation 
 
 But first, let's create some structure. Create a `components` folder inside our `src` folder. We can move our `App.js` there since it is our root component. Go to `index.js` and change the import of `App` to
 ```js
-import App from "./components/App"
+import App from "./components/App";
 ``` 
-In the `components` folder create `Navigation.js`. Most of the code is taken from [React Bootstrap examples for a mobile.friendly NavBar](https://react-bootstrap.github.io/components/navbar/#navbars-mobile-friendly)
-'''js
+In the `components` folder create `Navigation.js`. Most of the code is taken from [React Bootstrap examples for a mobile-friendly NavBar](https://react-bootstrap.github.io/components/navbar/#navbars-mobile-friendly)
+```js
 import React from "react";
 import Navbar from "react-bootstrap/Navbar";
 import Nav from "react-bootstrap/Nav";
@@ -46,4 +46,4 @@ function Navigation() {
 }
 
 export default Navigation;
-'''
+```
