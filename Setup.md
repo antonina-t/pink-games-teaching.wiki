@@ -208,6 +208,7 @@ So now, in order to deploy we need to run:
 npm run predeploy
 git add --all
 git commit -m “Some message describing our changes”
+git push
 npm run deploy
 ```
 
