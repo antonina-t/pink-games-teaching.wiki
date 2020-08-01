@@ -47,3 +47,96 @@ function Navigation() {
 
 export default Navigation;
 ```
+
+Now let's use this new component in `App.js`:
+```js
+import React from "react";
+import Navigation from "./Navigation";
+
+function App() {
+  return <Navigation></Navigation>;
+}
+
+export default App;
+```
+
+If you run the project, you should see our new Navbar. Clicking the links won't work yet, but don't worry, here comes React Router to the rescue!
+```sh
+npm install react-router react-router-dom
+```
+React Router lets us create a single page application with routing. Clicking the navigation links will change the URL and display different components on the page without a page reload. The browser history will also work - pressing back or forward buttons in your browser will switch the URLs and views accordingly, all without reloading the page. [Here](https://reactrouter.com/web/example/basic) is a basic example of its usage.
+
+First, we need four new components: `Home.js` and the components for our three games. Create `Home.js` in the `components` folder, but for the games let's create some structure. Create three folders under `components`: `memory`, `snake` and `minesweeper` and place an `index.js` in each of them. Contents of `Home.js`:
+```js
+import React from "react";
+
+function Home() {
+  return <h2>Welcome to nostalgic games with React.js!</h2>;
+}
+
+export default Home;
+```
+The contents of the other three should be the same for now, just change the `<h2>` content to something like "Memory/Snake/Minesweeper game will be here...".
+
+Now to the `App.js` and change its contents to the following. All our contents need to be wrapped in a `Router` element, which is either `BrowserRouter` or `HashRouter`. We will use the latter. Underneath the Navigation component we place a `Switch` - it renders the specified element depending on the route.
+```js
+import React from "react";
+import Navigation from "./Navigation";
+import { HashRouter as Router, Switch, Route } from "react-router-dom";
+import Home from "./Home";
+import Memory from "./memory";
+import Snake from "./snake";
+import Minesweeper from "./minesweeper";
+
+function App() {
+  return (
+    <Router>
+      <Navigation></Navigation>
+      <Switch>
+        <Route exact path="/" component={Home} />
+        <Route path="/memory" component={Memory} />
+        <Route path="/snake" component={Snake} />
+        <Route path="/minesweeper" component={Minesweeper} />
+      </Switch>
+    </Router>
+  );
+}
+
+export default App;
+```
+Now let's work on `Navigation.js`: we need to update our links a bit. As we are using React Bootstrap Navbar, our links are right now `Nav.Link`s. They need to be changed to `Link`s in order for the Router to work. To keep the Bootstrap look we can just add a `className` attribute to our `Link`s. Here is the updated `Navigation.js`:
+```js
+import React from "react";
+import Navbar from "react-bootstrap/Navbar";
+import Nav from "react-bootstrap/Nav";
+import { Link } from "react-router-dom";
+
+function Navigation() {
+  return (
+    <Navbar collapseOnSelect expand="sm" bg="light" variant="light">
+      <Link to="/" className="navbar-brand">
+        Games
+      </Link>
+      <Navbar.Toggle aria-controls="responsive-navbar-nav" />
+      <Navbar.Collapse id="responsive-navbar-nav">
+        <Nav className="mr-auto">
+          <Link to="/memory" className="nav-link">
+            Memory
+          </Link>
+          <Link to="/snake" className="nav-link">
+            Snake
+          </Link>
+          <Link to="/minesweeper" className="nav-link">
+            Minesweeper
+          </Link>
+        </Nav>
+      </Navbar.Collapse>
+    </Navbar>
+  );
+}
+
+export default Navigation;
+```
+
+Et-voilà! Run your project and check the result. I think we need to center our text and throw in some cool background picture. For that, we need CSS.
+
