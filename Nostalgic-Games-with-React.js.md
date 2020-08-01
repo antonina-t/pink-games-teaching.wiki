@@ -2,7 +2,7 @@ Welcome, friend! We hope you are excited to build some games with us and learn R
 Here is our plan for the week.
 
 ### Day 1
-[Setup](https://github.com/antonina-t/pink-games-teaching/wiki/Setup-guide)  
+[Setup](https://github.com/antonina-t/pink-games-teaching/wiki/Setup)  
 Basic website
 
 ### Day 2
