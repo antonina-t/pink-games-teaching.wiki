@@ -1,5 +1,3 @@
-# Setup guide
-
 Hello! This is the setup guide for our project. We will be going through it on the first day of the camp.
 
 ## Install required programs
