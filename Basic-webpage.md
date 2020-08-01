@@ -71,7 +71,11 @@ First, we need four new components: `Home.js` and the components for our three g
 import React from "react";
 
 function Home() {
-  return <h2>Welcome to nostalgic games with React.js!</h2>;
+  return (
+    <div>
+      <h2>Welcome to nostalgic games with React.js!</h2>
+    </div>
+  );
 }
 
 export default Home;
@@ -138,5 +142,45 @@ function Navigation() {
 export default Navigation;
 ```
 
-Et-voilà! Run your project and check the result. I think we need to center our text and throw in some cool background picture. For that, we need CSS.
+Et voilà! Run your project and check the result. I think we need to center our text and throw in some cool background picture. For that, we need CSS.
+Create `App.css` next to `App.js` with the style for our text:
+```css
+.text-container {
+  position: absolute;
+  top: 50%;
+  width: 100%;
+  text-align: center;
+}
+```
+Import this file in the `App.js` by adding
+```js
+import "./App.css";
+```
+Now go to our four components (home, memory, snake and minesweeper) and add `className="text-container"` to the `<div>`s.
+
+Create `index.css` next to the root `index.js` to add the style for the background image. You can download some image from e.g. [here](https://www.pexels.com/search/website%20background/). Create a directory `images` under `src` and save it there. Our `index.css` should look like this (change the path to the image for your image):
+```css
+body {
+  background: url("./images/pexels-fwstudio-164005.jpg") no-repeat center center
+    fixed;
+  background-size: cover;
+  -webkit-background-size: cover;
+  -moz-background-size: cover;
+  -o-background-size: cover;
+}
+```
+Import `index.css` in your `index.js` the same way we did for the `App.js` above.
+
+Run you code and check so that everything looks amazing.  
+
+Now let's save our work:
+```
+npm run predeploy
+git add --all
+git commit -m "Basic webpage"
+git push
+npm run deploy
+```
+
+...And we're done! Great job! 🥇
 
