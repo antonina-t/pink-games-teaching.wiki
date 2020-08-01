@@ -6,7 +6,7 @@ Here is our plan for the week.
 
 ### Day 1
 [Setup](https://github.com/antonina-t/pink-games-teaching/wiki/Setup)  
-Basic website
+[Basic website](https://github.com/antonina-t/pink-games-teaching/wiki/Basic-webpage)
 
 ### Day 2
 Memory game
