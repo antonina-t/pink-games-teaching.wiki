@@ -150,6 +150,7 @@ Create `App.css` next to `App.js` with the style for our text:
   top: 50%;
   width: 100%;
   text-align: center;
+  background-color: white;
 }
 ```
 Import this file in the `App.js` by adding
