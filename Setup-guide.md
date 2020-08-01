@@ -33,7 +33,7 @@ Let’s install `React.js` into our project (run this in VS Code terminal):
 npm install react react-dom
 ```
 
-Not let us install our development dependencies (things needed to build the code that will be used in production).
+Now let us install our development dependencies (things needed to build the code that will be used in production).
 When programming in React we will use a syntax called `JSX`, which lets us mix `HTML` code with `JavaScript` code. `JSX` needs to be transpiled (translated) to regular `JavaScript` for browsers to understand it. In order to do that we need a tool called `Babel`. Another thing `Babel` is great at is transpiling modern `JavaScript` to older versions, so that older browsers understand it. Let’s install `Babel`:
 ```sh
 npm install --save-dev @babel/core @babel/preset-env @babel/preset-react
