@@ -1,3 +1,6 @@
+# Nostalgic games with React.js
+_by Antonina Tellow_
+
 Welcome, friend! We hope you are excited to build some games with us and learn React.js!  
 Here is our plan for the week.
 
