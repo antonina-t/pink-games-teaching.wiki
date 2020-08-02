@@ -4,9 +4,12 @@ _by Antonina Tellow_
 Welcome, friend! We hope you are excited to build some games with us and learn React.js!  
 Here is our plan for the week.
 
+### Before we start
+[Things to install before the camp starts](https://github.com/antonina-t/pink-games-teaching/wiki/0.-Before-we-start)
+
 ### Day 1
-[Setup](https://github.com/antonina-t/pink-games-teaching/wiki/Setup)  
-[Basic website](https://github.com/antonina-t/pink-games-teaching/wiki/Basic-webpage)
+[Setup](https://github.com/antonina-t/pink-games-teaching/wiki/1.-Setup)  
+[Basic website](https://github.com/antonina-t/pink-games-teaching/wiki/2.-Basic-webpage)
 
 ### Day 2
 Memory game
