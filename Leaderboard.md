@@ -37,3 +37,139 @@ firebase.initializeApp(firebaseConfig);
 firebase.analytics();
 ```
 
+## Reading from the database
+
+Now that we're connected, let's see if we can fetch that entry that we created in the `memory` collection.
+
+First, we need to enable reads and writes to the database. Go to your Firebase console, choose Database and then Rules. Change the middle part to:
+```
+allow read, write: if request.auth != null;
+```
+
+And now let's try implementing reading from the database. See [documentation](https://firebase.google.com/docs/firestore/) for further studies.
+
+First, let's try to print our leaderboard to the console. Let us create a `utils.js` file in the root of our project:
+```js
+import * as firebase from "firebase/app";
+import "firebase/auth";
+import "firebase/firestore";
+
+export function fetchLeaderboard(game) {
+  const auth = firebase.auth();
+  const db = firebase.firestore();
+  return auth
+    .signInAnonymously()
+    .then(() => db.collection(game).get())
+    .then((querySnapshot) => {
+      let leaderboard = [];
+      querySnapshot.forEach((doc) => {
+        leaderboard.push(doc.data());
+      });
+      return leaderboard;
+    })
+    .catch(function (error) {
+      console.log("Error getting leaderboard: ", error);
+    });
+}
+```
+
+And now let us print the leaderboard to the console. Add this import to `memory/index.js`
+```js
+import * as firebaseUtils from "../../firebaseUtils";
+```
+
+Just temporarily, add this code to our `onCardClick`. Whenever we click a card, we will print the leaderboard to the console:
+```js
+utils
+  .fetchLeaderboard("memory")
+  .then((leaderboard) => console.log(leaderboard));
+```
+
+Notice that `fetchLeaderboard` returns a Promise and we are using `then` with a callback that executes after the leaderboard has been fetched.
+In you console output you should see an array with one object: your dummy score.
+
+You can now remove this temporary code from `onCardClick`.
+
+## Show leaderboard in the modal
+
+Let's incorporate our leaderboard into our modal. Here is what the modal looks like right now:
+```js
+import React from "react";
+import Modal from "react-bootstrap/Modal";
+import Button from "react-bootstrap/Button";
+
+function ResultModal({ show, handleClose, header, body }) {
+  return (
+    <Modal show={show} onHide={handleClose}>
+      <Modal.Header closeButton>
+        <Modal.Title>{header}</Modal.Title>
+      </Modal.Header>
+      <Modal.Body>{body}</Modal.Body>
+      <Modal.Footer>
+        <Button variant="light" onClick={handleClose}>
+          OK
+        </Button>
+      </Modal.Footer>
+    </Modal>
+  );
+}
+
+export default ResultModal;
+```
+
+Once the user has won the game, let us show the leaderboard in our modal.
+
+You probably noticed that the leaderboard took a bit of time (like a second?) to load. This means that we need to let our user wait a little bit before we show it. In the meantime, we can display a spinner or just simply write "Loading leaderboard...". To get this to work we will be using `useState` and `useEffect` hooks in `ResultModal.js`. Let us import them:
+```js
+import { React, useState, useEffect } from "react";
+```
+
+Let us create a state variable for the leaderboard:
+```
+const [leaderboard, setLeaderboard] = useState(null);
+```
+
+And let's extend our `<Modal.Body>` so that it also contains the leaderboard. If we don't have any, we will show some text, otherwise we map through the leaderboard array and print out its contents in a nice way. Here is the result:
+```js
+<Modal show={show} onHide={handleClose}>
+  <Modal.Header closeButton>
+    <Modal.Title>{header}</Modal.Title>
+  </Modal.Header>
+  <Modal.Body>
+    {body}
+    <br />
+    {leaderboard ? (
+      leaderboard.map((entry, i) => (
+        <p key={i}>{`${i + 1}. ${entry.name}: ${entry.timeMs}ms`}</p>
+      ))
+    ) : (
+      <p>Loading leaderboard...</p>
+    )}
+  </Modal.Body>
+  <Modal.Footer>
+    <Button variant="light" onClick={handleClose}>
+      OK
+    </Button>
+  </Modal.Footer>
+</Modal>
+```
+
+In order to fetch the leaderboard, let us use the `useEffect` hook:
+```js
+useEffect(() => {
+  if (show) {
+    console.log("Fetching leaderboard...");
+    utils
+      .fetchLeaderboard("memory")
+      .then((fetchedLeaderboard) => setLeaderboard(fetchedLeaderboard));
+  }
+}, [show]);
+```
+
+Notice that the effect listen to changes to the `show` prop and fetches leaderboard every time the modal is shown.
+
+Let us do a little refactoring: move your `prettifyTime` function to the `utils.js` file and let us use it in both `memory/index.js` and `ResultModal.js`.
+
+## Writing to the database
+
+
