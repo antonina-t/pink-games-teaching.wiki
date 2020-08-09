@@ -216,3 +216,7 @@ export function saveScore(game, score) {
 ```
 
 And we are done with the leaderboard! Time to set some records 🎮!
+
+## Exercise
+
+As an exercise, let us add a Leaderboard button to our StatusBar. This will allow us to see the leaderbord at any time, without having to finish the game.
