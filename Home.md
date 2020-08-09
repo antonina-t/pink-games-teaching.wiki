@@ -12,9 +12,9 @@ Here is our plan for the week.
 [Basic webpage](https://github.com/antonina-t/pink-games-teaching/wiki/2.-Basic-webpage)
 
 ### Day 2
-[Memory: Part 1](https://github.com/antonina-t/pink-games-teaching/wiki/3.-Memory:-Part-1)
-[Memory: Part 2](https://github.com/antonina-t/pink-games-teaching/wiki/4.-Memory:-Part-2)
-[Memory: Extra tasks](https://github.com/antonina-t/pink-games-teaching/wiki/5.-Memory:-Extra-tasks)
+[Memory: Part 1](https://github.com/antonina-t/pink-games-teaching/wiki/3.-Memory:-Part-1)  
+[Memory: Part 2](https://github.com/antonina-t/pink-games-teaching/wiki/4.-Memory:-Part-2)  
+[Memory: Extra tasks](https://github.com/antonina-t/pink-games-teaching/wiki/5.-Memory:-Extra-tasks)  
 
 ### Day 3
 Snake game
