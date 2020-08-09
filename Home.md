@@ -17,7 +17,7 @@ Here is our plan for the week.
 [Memory: Extra tasks](https://github.com/antonina-t/pink-games-teaching/wiki/5.-Memory:-Extra-tasks)  
 
 ### Day 3
-[Leaderboard](https://github.com/antonina-t/pink-games-teaching/wiki/6.-Leaderboard)
+[Leaderboard](https://github.com/antonina-t/pink-games-teaching/wiki/6.-Leaderboard)  
 Snake
 
 ### Day 4 
