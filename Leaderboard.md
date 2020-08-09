@@ -136,8 +136,7 @@ And let's extend our `<Modal.Body>` so that it also contains the leaderboard. If
     <Modal.Title>{header}</Modal.Title>
   </Modal.Header>
   <Modal.Body>
-    {body}
-    <br />
+    <p>{body}</p>
     {leaderboard ? (
       leaderboard.map((entry, i) => (
         <p key={i}>{`${i + 1}. ${entry.name}: ${entry.timeMs}ms`}</p>
@@ -172,4 +171,48 @@ Let us do a little refactoring: move your `prettifyTime` function to the `utils.
 
 ## Writing to the database
 
+We need to also add a way to save a player's score. For that purpose, let us add a text field to our modal, where the player will enter their nickname. Changes to this text field will write to a new state variable: `name`. We will also need a score to save, and it is nothing that the modal is aware of at the moment. The solution is to send a `timeMs` value as a prop from the parent component.
 
+Define the new state variable:
+```js
+const [name, setName] = useState(null);
+```
+
+Define this function somewhere within the modal:
+```
+function saveScore() {
+  if (name) {
+    utils.saveScore("memory", { name: name, timeMs: timeMs });
+  }
+}
+```
+
+And now let us use a form control from React Bootstrap for our input field. Import it like this:
+```js
+import Form from "react-bootstrap/Form";
+```
+
+Insert this at the end of our `<Modal.Body>` element:
+```js
+<Form.Control
+  type="text"
+  placeholder="Your name"
+  onChange={(event) => setName(event.target.value)}
+/>
+```
+
+Lastly, next implement the `saveScore` in our `utils.js`:
+```js
+export function saveScore(game, score) {
+  const auth = firebase.auth();
+  const db = firebase.firestore();
+  auth
+    .signInAnonymously()
+    .then(() => db.collection(game).add(score))
+    .catch(function (error) {
+      console.log("Error saving score: ", error);
+    });
+}
+```
+
+And we are done with the leaderboard! Time to set some records 🎮!
