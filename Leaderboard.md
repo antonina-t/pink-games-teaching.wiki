@@ -166,7 +166,7 @@ useEffect(() => {
 }, [show]);
 ```
 
-Notice that the effect listen to changes to the `show` prop and fetches leaderboard every time the modal is shown.
+Notice that the effect listens to changes to the `show` prop and fetches leaderboard every time the modal is shown.
 
 Let us do a little refactoring: move your `prettifyTime` function to the `utils.js` file and let us use it in both `memory/index.js` and `ResultModal.js`.
 
