@@ -215,8 +215,8 @@ export function saveScore(game, score) {
 }
 ```
 
-And we are done with the leaderboard! Time to set some records 🎮!
+And we are done with the leaderboard! Save you work, and then it's time to set some records 🎮!
 
 ## Exercise
 
-As an exercise, let us add a Leaderboard button to our StatusBar. This will allow us to see the leaderbord at any time, without having to finish the game.
+As an exercise, let us add a Leaderboard button to our StatusBar. This will allow us to see the leaderbord at any time, without having to finish the game. We will use our `ResultModal` for this purpose. But if we are summoning it from the Leaderboard button, it should not ask us to save our score. We should also pause our timer for the time that the modal is shown.
