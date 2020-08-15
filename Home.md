@@ -21,7 +21,7 @@ Here is our plan for the week.
 [Snake: Part 1](https://github.com/antonina-t/pink-games-teaching/wiki/7.-Snake:-Part-1)
 
 ### Day 4 
-[Snake: Part 2](https://github.com/antonina-t/pink-games-teaching/wiki/8.-Snake:-Part-2)
+[Snake: Part 2](https://github.com/antonina-t/pink-games-teaching/wiki/8.-Snake:-Part-2)  
 [Minesweeper: Part 1](https://github.com/antonina-t/pink-games-teaching/wiki/9.-Minesweeper:-Part-1)
 
 ### Day 5
