@@ -26,3 +26,4 @@ Here is our plan for the week.
 
 ### Day 5
 [Minesweeper: Part 2](https://github.com/antonina-t/pink-games-teaching/wiki/10.-Minesweeper:-Part-2)
+[Minesweeper: Extra tasks](https://github.com/antonina-t/pink-games-teaching/wiki/11.-Minesweeper:-Extra-tasks)
