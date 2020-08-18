@@ -12,18 +12,18 @@ Here is our plan for the week.
 [Basic webpage](https://github.com/antonina-t/pink-games-teaching/wiki/2.-Basic-webpage)
 
 ### Day 2
-[Memory: Part 1](https://github.com/antonina-t/pink-games-teaching/wiki/3.-Memory:-Part-1)  
-[Memory: Part 2](https://github.com/antonina-t/pink-games-teaching/wiki/4.-Memory:-Part-2)  
-[Memory: Extra tasks](https://github.com/antonina-t/pink-games-teaching/wiki/5.-Memory:-Extra-tasks)  
+[Memory: Part 1](https://github.com/antonina-t/pink-games-teaching/wiki/3.-Memory,-Part-1)  
+[Memory: Part 2](https://github.com/antonina-t/pink-games-teaching/wiki/4.-Memory,-Part-2)  
+[Memory: Extra tasks](https://github.com/antonina-t/pink-games-teaching/wiki/5.-Memory,-Extra-tasks)  
 
 ### Day 3
 [Leaderboard](https://github.com/antonina-t/pink-games-teaching/wiki/6.-Leaderboard)  
-[Snake: Part 1](https://github.com/antonina-t/pink-games-teaching/wiki/7.-Snake:-Part-1)
+[Snake: Part 1](https://github.com/antonina-t/pink-games-teaching/wiki/7.-Snake,-Part-1)
 
 ### Day 4 
 [Snake: Part 2](https://github.com/antonina-t/pink-games-teaching/wiki/8.-Snake:-Part-2)  
-[Minesweeper: Part 1](https://github.com/antonina-t/pink-games-teaching/wiki/9.-Minesweeper:-Part-1)
+[Minesweeper: Part 1](https://github.com/antonina-t/pink-games-teaching/wiki/9.-Minesweeper,-Part-1)
 
 ### Day 5
-[Minesweeper: Part 2](https://github.com/antonina-t/pink-games-teaching/wiki/10.-Minesweeper:-Part-2)  
-[Minesweeper: Extra tasks](https://github.com/antonina-t/pink-games-teaching/wiki/11.-Minesweeper:-Extra-tasks)
+[Minesweeper: Part 2](https://github.com/antonina-t/pink-games-teaching/wiki/10.-Minesweeper,-Part-2)  
+[Minesweeper: Extra tasks](https://github.com/antonina-t/pink-games-teaching/wiki/11.-Minesweeper,-Extra-tasks)
