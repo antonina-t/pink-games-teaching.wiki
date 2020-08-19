@@ -7,7 +7,7 @@ Here is our plan for the week.
 ### Before we start
 [Things to install before the camp starts](https://github.com/antonina-t/pink-games-teaching/wiki/0.-Before-we-start)
 
-### Camp content: what we don't finish you can do on your own
+### Camp content (what we don't finish - try to do on your own afterwards)
 1. [Setup](https://github.com/antonina-t/pink-games-teaching/wiki/1.-Setup)  
 2. [Basic webpage](https://github.com/antonina-t/pink-games-teaching/wiki/2.-Basic-webpage)
 3. [Memory: Part 1](https://github.com/antonina-t/pink-games-teaching/wiki/3.-Memory,-Part-1)  
